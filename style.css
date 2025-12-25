@@ -1,0 +1,229 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    border: none;
+    list-style: none;
+    text-decoration: none;
+    outline: none;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+:root {
+    --corPrincipal:#6c5ce7;
+    --corTexto: #b2bec3;
+    --corText2:#fff;
+}
+body {
+    background-color: var(--corText2);
+    background-image: url("/imagem/html-css-collage-concept-with-hacker.jpg");
+    background-size: cover;
+    
+}
+
+header {
+    background-color: #6c5ce7;
+    padding: 16px 120px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+} 
+
+.tema  {
+    cursor: pointer;
+}
+
+
+
+header input {
+    width: 100%;
+    height: 60px;
+    padding: 0 10px;
+    border-radius: 10px;
+    font-size: 18px;
+}
+
+#tarefas {
+    padding: 60px 120px;
+}
+
+#tarefas h2 {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size: 48px; 
+    color: var(--corTexto)
+}
+
+#tarefas  button {
+    height: 60px;
+    background-color: var(--corPrincipal);
+    font-size: 12px;
+    font-weight: bold;
+    padding: 0 26px;
+    border-radius: 5px;
+    color: var(--corText2);
+    text-transform: uppercase;
+    letter-spacing: 0, 75;
+    cursor: pointer;
+    transition-duration: 300ms;
+}
+
+#tarefas h2 button:hover {
+    background-color: rgb(54, 9, 95);
+}
+
+#tarefas h6 {
+    text-align: center;
+    font-size: 24px;
+    color: var(--corTexto)
+}
+#tarefas ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-top: 30px;
+}
+
+#tarefas ul li {
+    width: calc(25% - 12px);
+    background-color: var(--corPrincipal);
+    color: var(--corText2);
+    padding: 10px;
+    border-radius: 9px;
+    box-shadow: 0 5px 10px #00000015;
+    display: initial;
+    text-transform: uppercase;
+}
+
+#tarefas ul li.oculto {
+    display: none;
+}
+
+#tarefas h5 {
+    font-size: 16px;
+    margin-bottom: 16px;
+}
+#tarefas p {
+    font-size: 14px;
+    
+}
+
+#tarefas .icone {
+    display: flex;
+    justify-content: end;
+    cursor: pointer;
+    margin-top: 5px;
+    color: var(--corTexto)
+}
+
+
+#tarefas .icone:hover {
+    color: var(--corText2);
+}
+
+#overlay {
+    width: 100%;
+    height: 100%;
+    top: 0;
+    left: 0;
+    position: fixed;
+    background-color: #00000080;
+    z-index: 1;
+    visibility: hidden;
+    opacity: 0;
+    transition-duration: 200ms;   
+}
+
+#overlay.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+.modal {
+    width: 400px;
+    background-color: var(--corText2);
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    z-index: 2;
+    padding: 16px;
+    border-radius: 10px;
+    position: fixed;
+    visibility: hidden;
+    opacity: 0;
+    transition-duration: 200ms;
+}
+
+.modal.active {
+    opacity: 1;
+    visibility: visible;
+}
+
+.modal form h3 {
+    font-size: 24px;
+    color:var(--corTexto);
+    margin-bottom: 27px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.modal form h3 i:hover {
+    color: var(--corPrincipal);
+
+}
+
+.modal form label {
+    display: block;
+    font-size: 12px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: .75px;
+    margin-bottom: 6px;
+
+}
+
+.modal form input {
+    width: 100%;
+    height: 45px;
+    border: 2px solid var(--corTexto);
+    border-radius: 5px;
+    margin-bottom: 10px;
+    padding-left: 10px;
+}
+
+.modal form input:focus {
+    border-color: var(--corPrincipal);
+}
+
+.modal form textarea {
+    width: 100%;
+    height: 60px;
+    border: 2px solid #dedede;
+    border-radius: 5px;
+    margin-bottom: 10px;
+
+}
+
+.modal form textarea:focus {
+    border-color: var(--corPrincipal);
+}
+
+.modal form button {
+    height: 60px; 
+    width: 100%;
+    background-color: var(--corPrincipal);
+    font-size: 12px;
+    font-weight: bold;
+    padding: 0 26px;
+    border-radius: 5px;
+    color: var(--corText2);
+    text-transform: uppercase;
+    letter-spacing: 0, 75;
+    cursor: pointer;
+    transition-duration: 300ms;
+}
+
+.modal form button:hover {
+     background-color: rgb(54, 9, 95);
+}

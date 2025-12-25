@@ -1,0 +1,29 @@
+{
+  "tarefas": [
+    {
+      "titulo": "tarefa 01",
+      "descricao": "estudar html",
+      "id": 1
+    },
+    {
+      "titulo": "tarefa 02",
+      "descricao": "estudar css",
+      "id": 2
+    },
+    {
+      "titulo": "estudar",
+      "descricao": "primeiro js",
+      "id": 3
+    },
+    {
+      "titulo": "tarefa 04",
+      "descricao": "react",
+      "id": 4
+    },
+    {
+      "titulo": "tarefa 05",
+      "descricao": "inglês",
+      "id": 5
+    }
+  ]
+}

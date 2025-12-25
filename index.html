@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <title>Aula11-Gt</title>
+</head>
+
+<body>
+    <header>
+       <div>
+         <input type="text" id="busca" onkeyup="pesquisarTarefa()" placeholder="Pesquisar por Titulo">
+       </div>
+       <div>
+        <img class="tema" src="/imagens/night-light.png" onclick="alterarTema()" alt="">
+       </div> 
+    </header>
+    <main>
+        <section id="tarefas">
+            <h2>Tarefas<button onclick="abrirModal()">Nova Tarefa</button></h2>
+            <!-- <h6>Nenhuma Tarefa Encontrada</h6>-->
+            <ul id="lista">
+            </ul>
+        </section>
+        <section onclick="fecharModal()" id="overlay"></section>
+        <div id="criaTarefa" class="modal">
+            <form onsubmit="novaTarefa(event)">
+                <h3>Criar Tarefa <i onclick="fecharModal()" class='bx  bx-x'></i> </h3>
+                <label for="titulo">Titulo</label>
+                <input type="text" id="titulo" required>
+                <label for="descricao">Descriçaõ</label>
+                <textarea id="descricao" required></textarea>
+                <button>Criar</button>
+            </form>
+        </div>
+    </main>
+    <script src="/main.js"></script>
+
+
+</body>
+
+</html>
